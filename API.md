@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerolink/api/>
+
 # API
 
 This page is for **client and tool developers**. Everything here is drawn from the bridge

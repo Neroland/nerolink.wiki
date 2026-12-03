@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerolink/getting-started/>
+
 # Getting Started
 
 NeroLink is a **server-side** mod. Install it on the server (or on the host of a

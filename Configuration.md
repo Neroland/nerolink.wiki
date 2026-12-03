@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerolink/configuration/>
+
 # Configuration
 
 NeroLink registers its config with Neroland Core's config system, so it lives in

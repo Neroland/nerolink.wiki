@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerolink/relay/>
+
 # Relay
 
 The relay lets companion clients reach a NeroLink bridge from **anywhere** — a home or

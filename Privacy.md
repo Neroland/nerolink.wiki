@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerolink/privacy/>
+
 # Privacy
 
 NeroLink is built to know as little about players as possible. This page summarises how
